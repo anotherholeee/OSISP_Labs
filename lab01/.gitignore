@@ -1,0 +1,27 @@
+# Объектные файлы
+*.o
+*.a
+
+# Исполняемые файлы
+lab01
+program
+*.exe
+
+# Каталоги сборки
+build/
+build-*/
+
+# Временные файлы редакторов
+*~
+*.swp
+*.swo
+*.tmp
+
+# Файлы, создаваемые IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# Файлы ОС (MacOS)
+.DS_Store
+Thumbs.db

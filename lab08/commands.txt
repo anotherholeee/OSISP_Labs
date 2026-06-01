@@ -1,0 +1,13 @@
+# Это комментарий
+INFO
+LIST
+CD subdir1
+LIST
+CD /subdir2
+LIST
+CD ..
+LIST
+CD ..
+ECHO Hello World!
+INFO
+QUIT
